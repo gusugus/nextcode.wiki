@@ -9,6 +9,6 @@ Envio de id's encriptados*
 CRUD.php usuarios con sesion*
 #
 #
-*Solo aplica en Productos
+_*Aplica en Productos
 #
 **Productos, Encriptacion(Producto)
